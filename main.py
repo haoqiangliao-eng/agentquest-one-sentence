@@ -8,6 +8,7 @@ SENTENCE = (
 
 
 def main() -> None:
+    """Write the one-sentence AgentQuest growth idea for grading."""
     output = Path("/output/entry.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(SENTENCE + "\n", encoding="utf-8")
